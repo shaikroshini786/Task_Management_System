@@ -1,0 +1,71 @@
+.users-container{
+  margin-left:260px;
+  padding:40px;
+  min-height:100vh;
+  background:#f8fafc;
+  overflow-x:hidden;
+}
+
+.page-title{
+  text-align:center;
+  font-size:42px;
+  font-weight:700;
+  margin-bottom:20px;
+  color:#0f172a;
+}
+
+.user-form{
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  margin-bottom:30px;
+}
+
+.user-form label{
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.user-form input,
+.user-form select{
+  border-radius:10px;
+}
+
+.users-table{
+  background:white;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.users-table th{
+  background:#2563eb;
+  color:white;
+  text-align:center;
+}
+
+.users-table td{
+  text-align:center;
+  vertical-align:middle;
+}
+
+.btn-edit{
+  background:#2563eb;
+  border:none;
+  margin-right:5px;
+}
+
+.btn-delete{
+  background:#ef4444;
+  border:none;
+}
+
+@media(max-width:768px){
+
+  .users-container{
+    margin-left:0;
+    padding:20px;
+  }
+
+}
